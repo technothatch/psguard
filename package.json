@@ -1,0 +1,29 @@
+{
+  "name": "@technothatch/psguard",
+  "version": "0.1.0",
+  "description": "Know what a PowerShell script will do before you run it. AST-based read-only / mutating / dangerous classification for agents and reviewers.",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "psguard": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "cli": "node dist/cli.js",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e-psguard.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
